@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-jhEc3EizKlU0RdvQ21D06BBgTk+bk7LAfTHITSFK5to='; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-lRI9qnCwS/eribWiJbhDo8N7exvGEJw2Nnb2bn5wFMU='; img-src data:; base-uri 'none'; form-action 'none'">
 <title>流量總管｜每日總覽</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%23205846'/%3E%3Cpath stroke='%23d9f88a' stroke-width='4' d='M10 28V17m10 11V9m10 19V14'/%3E%3C/svg%3E">
 <style>
@@ -15,10 +15,23 @@
 @media(max-width:620px){.intro{padding:22px 0 14px;gap:6px}.intro h1{width:100%;font-size:26px}.brand{font-size:19px}.brand svg{width:31px;height:31px}header>div,main,footer{padding-left:14px;padding-right:14px}.cards{gap:10px}.card{padding:14px}.card .row{font-size:13px}.card strong{font-size:30px}.card .unit{font-size:12px}.glyph{width:25px;height:25px;border-radius:8px}.glyph svg{height:15px;width:15px}.card small{font-size:12px}section{padding:17px 15px;margin-top:13px}h2{font-size:18px}.charts{margin-top:13px;gap:13px}.toolbar button{font-size:13px}.bars>div{grid-template-columns:1.2fr 1fr 47px;font-size:13px}.scroll{overflow:visible}.scroll thead{display:none}table,tbody,tr{display:block}tr{padding:10px 0;border-top:1px solid var(--line)}td,td.num{display:flex;gap:9px;justify-content:space-between;align-items:baseline;padding:4px 0;border:0;text-align:right;overflow-wrap:anywhere}td:first-child{color:var(--g);text-align:left;font-size:15px}td:not(:first-child):before{content:attr(data-title);color:var(--mut);text-align:left;font-size:13px;flex:0 0 38%}td span{min-width:0}.entry{padding:22px}nav a{font-size:13px;flex:1;padding:6px;text-align:center}nav{gap:2px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{header,.toolbar,nav,footer{display:none}main{padding:0}body{background:white}.card,section{break-inside:avoid;print-color-adjust:exact}.card:first-child{background:white;color:black}.card:first-child small{color:black}}
+
+.tabs{display:inline-flex;gap:4px;padding:4px;border-radius:13px;background:#e3eae3;margin:24px 0 0}
+.tabs a{padding:7px 22px;color:#506557;text-decoration:none;font-weight:650;border-radius:10px;font-size:14px}
+.tabs a[aria-current]{background:#134939;color:white}
+.periodhead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.periodhead select{margin-top:24px;font:inherit;border:1px solid #ccd8cd;border-radius:11px;padding:9px 13px;background:#fff;color:#174634;max-width:100%}
+.intro{padding-top:21px}.recommend{border-left:5px solid #298263}.recommend ol{list-style:none;padding:0;counter-reset:action;margin:12px 0 0}.recommend li{position:relative;padding:10px 0 10px 42px;counter-increment:action;border-top:1px solid var(--line)}
+.recommend li:before{content:counter(action,decimal-leading-zero);position:absolute;left:0;top:11px;color:var(--g);font-size:14px;font-weight:700}
+.periodfoot{padding-top:10px;border-top:1px solid var(--line)}
+.bars>div{grid-template-columns:minmax(100px,1.1fr) 1.55fr 58px}.dim{color:var(--mut);font-weight:500}
+@media(max-width:620px){.periodhead select{margin:0;width:100%}.tabs{margin-top:17px;display:flex;flex:1}.tabs a{flex:1;padding:7px 6px;text-align:center;white-space:nowrap}.intro h1{font-size:24px}.bars>div{grid-template-columns:1.1fr 1fr 52px}.card .row{flex-wrap:wrap}.recommend li{padding-left:33px;font-size:14px}}
+@media print{.periodhead{display:none}details>*{display:block!important}section{break-inside:auto}tr{break-inside:avoid}}
 </style></head>
 <body id="top"><header><div><div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#134939"/><path d="M9 25V17m9 8V8m9 17V13" stroke="#d6f28d" stroke-width="4" stroke-linecap="round"/></svg>流量總管</div><nav aria-label="跳至區段"></nav><div class="toolbar"></div></div></header>
-<main><noscript>請開啟 JavaScript 以顯示報表。</noscript><div id="gate" hidden></div><div id="report"></div></main><footer></footer>
-<script type="application/json" id="data">{"body":"\u003c!-- TRAFFIC_SUMMARY:BEGIN -->\n**12/31 流量**　小日和 **147** 次造訪，醒來就知道 **15** 次。《姐姐陪我讀一章》下載 **152** 次，比前一天多 **105** 次。\n\u003c!-- TRAFFIC_SUMMARY:END -->\n\n\u003c!-- USAGE_SUMMARY:BEGIN -->\n**1/1 用量**　Gemini 網頁本週剩 **97%**，Claude 已用完，預計 1/2 02:00 重置。12 月私人 Actions 暫估 **78 分鐘**。\n\u003c!-- USAGE_SUMMARY:END -->\n\n---\n\n\u003c!-- TRAFFIC:BEGIN -->\n## 網站流量\n\n2026/12/31 台北全天　·　Cloudflare Web Analytics 已排除機器人　·　1/1 13 時許補查\n\n| 網站 | 造訪 | 瀏覽 | 熱門頁面與瀏覽次數 |\n| :--- | ---: | ---: | :--- |\n| [小日和](https://kidlabtw.com/) | **147** | **245** | 首頁 80、[國小額滿](https://kidlabtw.com/schools.html) 62、補助 33 |\n| [醒來就知道](https://wakebriefing.com/) | **15** | **21** | 首頁 10、AI 5、盤前與每日各 2 |\n\n小日和首頁合併 `/` 58 次和 `/index.html` 22 次。造訪可包含多次瀏覽。前一日完整基準未核實，暫不計算增減率。\n\n## 社群導流\n\n小日和 **147** 次造訪中，Facebook 帶來 **13 次（8.8%）**，Yahoo 帶來 1 次，其餘 133 次為直接或來源不明。醒來就知道的 15 次均為直接或來源不明。\n\n| 小日和 @kidlabtw | 追蹤者 | 12/31 發文 | 可辨識導站造訪 |\n| :--- | ---: | ---: | ---: |\n| [Facebook](https://www.facebook.com/kidlabtw/) | 0 | 3 | **13** |\n| [Instagram](https://www.instagram.com/kidlabtw/) | 1 | 3 | 未辨識 |\n| [Threads](https://www.threads.com/@kidlabtw) | 0 | 3 | 未辨識 |\n\n\u003cdetails>\n\u003csummary>看首批三個主題的成效與統計方式\u003c/summary>\n\n| 主題 | Threads 累計瀏覽 | Instagram 公開留言 |\n| :--- | ---: | ---: |\n| [雙北國小額滿](https://www.threads.com/@kidlabtw/post/DhnMfLcE06A) | **16** | 0 |\n| [元旦活動](https://www.threads.com/@kidlabtw/post/DhnMahIk--u) | 11 | 0 |\n| [品牌介紹](https://www.threads.com/@kidlabtw/post/DhnMVEyExFR) | 2 | 0 |\n\n追蹤者及貼文數據取自 1/1 台北 08:44 公開快照。Facebook 來源包括 www 7 次、手機版 6 次。首批貼文沒有逐篇追蹤參數，無法判定各篇帶來幾次造訪。各平台外連點擊、Facebook 互動及追蹤者淨增尚未取得。\n\n\u003c/details>\n\n**下一篇建議**　以「去年額滿的國小，今年還會滿嗎？」比較南港、內湖和汐止。Facebook 與 Threads 分別使用可追蹤連結，觀察哪個平台帶來更多造訪。\n\n## Podcast\n\nSoundOn　·　2026/12/31 UTC 全天，與 12/30 比較　·　累積值於 1/1 台北 13 時許補查\n\n| 節目 | 單日下載 | 比前日 | 累積下載 | 累積不重複下載 | 台灣占比 |\n| :--- | ---: | ---: | ---: | ---: | ---: |\n| 姐姐陪我讀一章 | **152** | **+105** | 207 | 71 | 25% |\n| 夜燈偵探社 | 1 | −4 | 128 | 41 | 49% |\n| 小小想一想 | 1 | 持平 | 62 | 12 | 17% |\n\n《姐姐陪我讀一章》的單日不重複下載由 24 次增至 **39 次**。台灣占比取自不重複下載的地區分布。下載次數與聽眾人數分開看。週圖含尚未結束的 1/1，完整七天合計待查。\n\n## 網站健康\n\n> [!WARNING]\n> **小日和版面位移不良率 12%（18／145），超過 10% 提醒值。** 首頁兩個網址合計占 16 筆，建議先比較修正後完整一天的頁尾位移。\n\n\u003cdetails>\n\u003csummary>查看效能、Google 收錄與主機用量\u003c/summary>\n\n| 12/31 台北全天 | 第 75 百分位 |\n| :--- | ---: |\n| 主要內容載入 LCP | 944 ms |\n| 互動延遲 INP | 40 ms |\n| 版面位移 CLS | 0 |\n\n1/1 上午 Search Console 顯示網站地圖發現 72 頁，實際收錄仍在處理。按每日 245 次瀏覽 × 0.3 MB × 30 天估算，每月約 2.21 GB，未計爬蟲和快取差異。實際傳輸量、快取命中率、429 及 5xx 待查，目前沒有足夠依據建議新增主機。\n\n\u003c/details>\n\u003c!-- TRAFFIC:END -->\n\n---\n\n\u003c!-- USAGE:BEGIN -->\n## AI 額度\n\n2027/1/1 台北 13:56　·　AI 中控最近查驗　·　表內百分比均為剩餘額度\n\n| 平台 | 本週剩餘 | 本時段剩餘 | 週重置（台北） |\n| :--- | ---: | ---: | :--- |\n| Claude 網頁 | **0%** | 暫停 | 1/2 02:00 |\n| Gemini 網頁 | **97%** | 100%（17:46 重置） | 1/1 18:46 |\n| Antigravity · Gemini | 67% | 85%（約 14:32 重置） | 1/2 約 15:00 |\n| Antigravity · Claude／GPT | 87% | 100%（重置未知） | 1/2 約 15:00 |\n\nGemini 與 Claude 網頁額外用量均已關閉。Antigravity 僅觀察。時段重置後須重新查驗。\n\n\u003cdetails>\n\u003csummary>查看 Orca 獨立讀數與其他服務\u003c/summary>\n\n12/31 17:42，Orca 讀到 Antigravity Gemini 週剩 71.5%、時段剩 85%，Claude／GPT 週剩 87.2%、時段剩 100%。與中控分開記錄。\n\nOpenRouter 在 12/31 17:41 剩 50／50 次，1/1 08:00 重置後餘額待查。ElevenLabs、Gemini API 和 Suno 未取得讀數。\n\n\u003c/details>\n\n## GitHub 用量\n\n**1 月待首份快照**　·　12 月私人 Actions 暫估 **78／2,000 分鐘（3.9%）**，尚未結算。\n\n| 項目 | 最近查驗 | 提醒門檻 |\n| :--- | ---: | ---: |\n| 12 月累計／月底推估 | 78／78 分鐘 | 1,200／1,400 分鐘 |\n| 12/31 當日累計至 17:42 | 5 分鐘 | 尚未涵蓋全日 |\n| 12/31 推送至 15:29 | 3 次 | 40 次／日 |\n| 新增定時工作流程 | 未發現，兩個公開庫部分檔案讀取失敗 | 新增即提醒 |\n\n\u003cdetails>\n\u003csummary>查看帳單、分鐘與推送的計算依據\u003c/summary>\n\n12/31 15:29 查核，Actions 運算已用 US$0.47／US$12，折抵後額外費用 **US$0**。12/30 至 12/31 17:52 未見帳務警示信。\n\n12/31 17:42 私人庫累計 78 分鐘（主專案 32、其他私人庫 46），當日分別為 4、1 分鐘。月底推估 78 ÷ 31 × 31 ＝ 78 分鐘，尚未結算。工作時間為估算，實際費用以 GitHub 折抵後金額為準。\n\n12/31 截至 15:29 的推送為 主專案 2 次、其他私人庫 1 次，依 GitHub 活動頁的 pushed 事件計算，後續事件資料待查。未計入建立分支、公開庫及其他組織。\n\n\u003c/details>\n\n## Orca 與測試\n\n**主線 CI 尚未恢復。** 最新第 33 次執行有 144 項通過、2 項失敗。修復分支測試通過，PR #4 仍待合併。\n\n**交付檢查**　12/31 到齊 3/3，已核對每日進度、GitHub 用量與 AI 用量紀錄。1/1 待台北 18:00 檢查。\n\n\u003cdetails>\n\u003csummary>查看派工與失敗紀錄\u003c/summary>\n\n12/31 17:30 日報記錄 4 成功、1 失敗，當天合併 0 件，待審 6 件。晨報優化第 19 次派工失敗後，第 20、21 次均成功。日報與用量檔已產出，兩項工作的最終執行狀態未確認。未發現新啟用 Actions 的私人庫。\n\n12/31 收到 3 封 主專案 主線 CI 失敗通知（第 31–33 次），與第 28 次同一問題。小日和第 31 次建置失敗，第 32 次已成功部署。\n\n\u003c/details>\n\n### 剩餘額度怎麼用\n\n1. 若有待整理的公開招生名冊，先確認 Gemini 時段餘額，再趁 1/1 18:46 週重置前核對漏列學校。\n2. OpenRouter 重置後先查免費餘額，再安排去重，避免沿用前一天的數字。\n3. 1/2 02:00 後確認 Claude 已恢復且額外用量關閉，再審查盲測 F 題及五案平手規則。\n\u003c!-- USAGE:END -->","time":"2027-01-01 17:20"}</script>
+<main><div class="periodhead"></div><noscript>請開啟 JavaScript 以顯示報表。</noscript><div id="gate" hidden></div><div id="report"></div></main><footer></footer>
+<script type="application/json" id="data">{"body":"\u003c!-- TRAFFIC_SUMMARY:BEGIN -->\n**12/31 流量**　小日和 **147** 次造訪，醒來就知道 **15** 次。《姐姐陪我讀一章》下載 **152** 次，比前一天多 **105** 次。\n\u003c!-- TRAFFIC_SUMMARY:END -->\n\n\u003c!-- USAGE_SUMMARY:BEGIN -->\n**1/1 用量**　ChatGPT／Codex 本週剩 **93%**，Gemini 網頁本週剩 **97%**，Claude 已用完，預計 1/2 02:00 重置。12 月私人 Actions 暫估 **78 分鐘**。\n\u003c!-- USAGE_SUMMARY:END -->\n\n---\n\n\u003c!-- TRAFFIC:BEGIN -->\n## 網站流量\n\n2026/12/31 台北全天　·　Cloudflare Web Analytics 已排除機器人　·　1/1 13 時許補查\n\n| 網站 | 造訪 | 瀏覽 | 熱門頁面與瀏覽次數 |\n| :--- | ---: | ---: | :--- |\n| [小日和](https://kidlabtw.com/) | **147** | **245** | 首頁 80、[國小額滿](https://kidlabtw.com/schools.html) 62、補助 33 |\n| [醒來就知道](https://wakebriefing.com/) | **15** | **21** | 首頁 10、AI 5、盤前與每日各 2 |\n\n小日和首頁合併 `/` 58 次和 `/index.html` 22 次。造訪可包含多次瀏覽。前一日完整基準未核實，暫不計算增減率。\n\n## 社群導流\n\n小日和 **147** 次造訪中，Facebook 帶來 **13 次（8.8%）**，Yahoo 帶來 1 次，其餘 133 次為直接或來源不明。醒來就知道的 15 次均為直接或來源不明。\n\n| 小日和 @kidlabtw | 追蹤者 | 12/31 發文 | 可辨識導站造訪 |\n| :--- | ---: | ---: | ---: |\n| [Facebook](https://www.facebook.com/kidlabtw/) | 0 | 3 | **13** |\n| [Instagram](https://www.instagram.com/kidlabtw/) | 1 | 3 | 未辨識 |\n| [Threads](https://www.threads.com/@kidlabtw) | 0 | 3 | 未辨識 |\n\n\u003cdetails>\n\u003csummary>看首批三個主題的成效與統計方式\u003c/summary>\n\n| 主題 | Threads 累計瀏覽 | Instagram 公開留言 |\n| :--- | ---: | ---: |\n| [雙北國小額滿](https://www.threads.com/@kidlabtw/post/DhnMfLcE06A) | **16** | 0 |\n| [元旦活動](https://www.threads.com/@kidlabtw/post/DhnMahIk--u) | 11 | 0 |\n| [品牌介紹](https://www.threads.com/@kidlabtw/post/DhnMVEyExFR) | 2 | 0 |\n\n追蹤者及貼文數據取自 1/1 台北 08:44 公開快照。Facebook 來源包括 www 7 次、手機版 6 次。首批貼文沒有逐篇追蹤參數，無法判定各篇帶來幾次造訪。各平台外連點擊、Facebook 互動及追蹤者淨增尚未取得。\n\n\u003c/details>\n\n**下一篇建議**　以「去年額滿的國小，今年還會滿嗎？」比較南港、內湖和汐止。Facebook 與 Threads 分別使用可追蹤連結，觀察哪個平台帶來更多造訪。\n\n## Podcast\n\nSoundOn　·　2026/12/31 UTC 全天，與 12/30 比較　·　累積值於 1/1 台北 13 時許補查\n\n| 節目 | 單日下載 | 比前日 | 累積下載 | 累積不重複下載 | 台灣占比 |\n| :--- | ---: | ---: | ---: | ---: | ---: |\n| 姐姐陪我讀一章 | **152** | **+105** | 207 | 71 | 25% |\n| 夜燈偵探社 | 1 | −4 | 128 | 41 | 49% |\n| 小小想一想 | 1 | 持平 | 62 | 12 | 17% |\n\n《姐姐陪我讀一章》的單日不重複下載由 24 次增至 **39 次**。台灣占比取自不重複下載的地區分布。下載次數與聽眾人數分開看。週圖含尚未結束的 1/1，完整七天合計待查。\n\n## 網站健康\n\n> [!WARNING]\n> **小日和版面位移不良率 12%（18／145），超過 10% 提醒值。** 首頁兩個網址合計占 16 筆，建議先比較修正後完整一天的頁尾位移。\n\n\u003cdetails>\n\u003csummary>查看效能、Google 收錄與主機用量\u003c/summary>\n\n| 12/31 台北全天 | 第 75 百分位 |\n| :--- | ---: |\n| 主要內容載入 LCP | 944 ms |\n| 互動延遲 INP | 40 ms |\n| 版面位移 CLS | 0 |\n\n1/1 上午 Search Console 顯示網站地圖發現 72 頁，實際收錄仍在處理。按每日 245 次瀏覽 × 0.3 MB × 30 天估算，每月約 2.21 GB，未計爬蟲和快取差異。實際傳輸量、快取命中率、429 及 5xx 待查，目前沒有足夠依據建議新增主機。\n\n\u003c/details>\n\u003c!-- TRAFFIC:END -->\n\n---\n\n\u003c!-- USAGE:BEGIN -->\n## AI 額度\n\n2027/1/1 台北　·　ChatGPT 17:37，其他平台 17:03–17:04　·　表內百分比均為查驗時的剩餘額度\n\n| 平台 | 本週剩餘 | 本時段剩餘 | 週重置（台北） |\n| :--- | ---: | ---: | :--- |\n| ChatGPT／Codex | **93%** | 未另列 | 1/8 09:13 |\n| Claude 網頁 | **0%** | 暫停 | 1/2 02:00 |\n| Gemini 網頁 | **97%** | 97%（17:46 重置） | 1/1 18:46 |\n| Antigravity · Gemini | 64% | 88%（約 19:32 重置） | 1/2 約 15:19 |\n| Antigravity · Claude／GPT | 87% | 100%（重置未知） | 1/2 約 15:51 |\n\nChatGPT 和 Codex 共用週額度，已用 7%。Antigravity 的 Claude／GPT 另計。Gemini 與 Claude 網頁額外用量均已關閉。Antigravity 僅觀察。時段重置後須重新查驗。\n\n\u003cdetails>\n\u003csummary>查看 Orca 獨立讀數與其他服務\u003c/summary>\n\n12/31 17:42，Orca 讀到 Antigravity Gemini 週剩 71.5%、時段剩 85%，Claude／GPT 週剩 87.2%、時段剩 100%。與中控分開記錄。\n\nOpenRouter 在 12/31 17:41 剩 50／50 次，1/1 08:00 重置後餘額待查。ElevenLabs、Gemini API 和 Suno 未取得讀數。\n\n\u003c/details>\n\n## GitHub 用量\n\n**1 月待首份快照**　·　12 月私人 Actions 暫估 **78／2,000 分鐘（3.9%）**，尚未結算。\n\n| 項目 | 最近查驗 | 提醒門檻 |\n| :--- | ---: | ---: |\n| 12 月累計／月底推估 | 78／78 分鐘 | 1,200／1,400 分鐘 |\n| 12/31 當日累計至 17:42 | 5 分鐘 | 尚未涵蓋全日 |\n| 12/31 推送至 15:29 | 3 次 | 40 次／日 |\n| 新增定時工作流程 | 未發現，兩個公開庫部分檔案讀取失敗 | 新增即提醒 |\n\n\u003cdetails>\n\u003csummary>查看帳單、分鐘與推送的計算依據\u003c/summary>\n\n12/31 15:29 查核，Actions 運算已用 US$0.47／US$12，折抵後額外費用 **US$0**。12/30 至 12/31 17:52 未見帳務警示信。\n\n12/31 17:42 私人庫累計 78 分鐘（主專案 32、其他私人庫 46），當日分別為 4、1 分鐘。月底推估 78 ÷ 31 × 31 ＝ 78 分鐘，尚未結算。工作時間為估算，實際費用以 GitHub 折抵後金額為準。\n\n12/31 截至 15:29 的推送為 主專案 2 次、其他私人庫 1 次，依 GitHub 活動頁的 pushed 事件計算，後續事件資料待查。未計入建立分支、公開庫及其他組織。\n\n\u003c/details>\n\n## Orca 與測試\n\n**主線 CI 尚未恢復。** 最新第 33 次執行有 144 項通過、2 項失敗。修復分支測試通過，PR #4 仍待合併。\n\n**交付檢查**　12/31 到齊 3/3，已核對每日進度、GitHub 用量與 AI 用量紀錄。1/1 17:30 日報有 6 成功、0 失敗。待台北 18:00 檢查交付。\n\n\u003cdetails>\n\u003csummary>查看派工與失敗紀錄\u003c/summary>\n\n12/31 17:30 日報記錄 4 成功、1 失敗，當天合併 0 件，待審 6 件。晨報優化第 19 次派工失敗後，第 20、21 次均成功。日報與用量檔已產出，兩項工作的最終執行狀態未確認。未發現新啟用 Actions 的私人庫。\n\n12/31 收到 3 封 主專案 主線 CI 失敗通知（第 31–33 次），與第 28 次同一問題。小日和第 31 次建置失敗，第 32 次已成功部署。\n\n\u003c/details>\n\n### 剩餘額度怎麼用\n\n1. 若有待整理的公開招生名冊，先確認 Gemini 時段餘額，再趁 1/1 18:46 週重置前核對漏列學校。\n2. OpenRouter 重置後先查免費餘額，再安排去重，避免沿用前一天的數字。\n3. 1/2 02:00 後確認 Claude 已恢復且額外用量關閉，再審查盲測 F 題及五案平手規則。\n\u003c!-- USAGE:END -->","time":"2027-01-01 17:37"}</script>
+<script type="application/json" id="history">{"days":{"2026-12-24":{"night":48,"think":0,"sister":0},"2026-12-25":{"night":67,"think":33,"sister":0},"2026-12-26":{"night":3,"think":14,"sister":0},"2026-12-27":{"night":1,"think":11,"sister":0,"claude":31,"gemini":98,"agGemini":91,"agGroup":87},"2026-12-28":{"night":2,"think":1,"sister":0,"claude":22,"gemini":98,"agGemini":75,"agGroup":87,"ghMonth":50,"ok":6,"fail":1},"2026-12-29":{"night":1,"think":1,"sister":0,"claude":12,"gemini":98,"agGemini":91,"agGroup":87,"ghMonth":64,"ok":4,"fail":4},"2026-12-30":{"night":5,"think":1,"sister":47,"claude":1,"gemini":97,"agGemini":78,"agGroup":87,"ghMonth":72,"ok":5,"fail":1,"kid":47,"kidPV":160,"wake":10,"wakePV":14,"fb":0,"schoolPV":33,"partial":true},"2026-12-31":{"night":1,"think":1,"sister":152,"claude":0,"gemini":97,"agGemini":71,"agGroup":87,"ghMonth":78,"ok":4,"fail":1,"kid":147,"kidPV":245,"wake":15,"wakePV":21,"fb":13,"schoolPV":62,"clsBad":18,"clsN":145,"extraUSD":0},"2027-01-01":{"claude":0,"gemini":97,"agGemini":64,"agGroup":87,"ok":6,"fail":0,"gpt":93}},"notes":{"M2026-12":["小日和的國小額滿頁在 12/30–31 有 95 次瀏覽，占這兩天 405 次瀏覽的 23.5%。12/30 是安裝日，先用這組數字選題，不計算日成長率。","《姐姐陪我讀一章》在 12/30–31 有 199 次下載，占三節目 12/24–31 合計 389 次的 51.2%。下一步比較各集上架後七天的下載中位數，另列《姐姐說三國》，避免集數多的系列占優勢。","12/29 的 4 次中斷都與互動提示有關。下次先核對無人值守的工作是否仍要求人工確認，再追蹤連續七天的中斷次數。"],"W2026-12-28":["12/31 的 147 次造訪中有 13 次可辨識為 Facebook。先測國小額滿主題，用不同連結區分 Facebook 與 Threads，再比較七天導站造訪。","12/28–31 共有 212 次下載，《姐姐陪我讀一章》占 199 次（93.9%）。12/31 比前一天多 105 次下載，不重複下載則從 24 次增至 39 次。分開觀察新集與舊集，找出增幅來源。","12/31 的首頁占 16／18 筆版面位移不良樣本。修正後先看下一個完整日，比較首頁不良比例。"]}}</script>
 <script>'use strict';
 const $=s=>document.querySelector(s);
 const report=$('#report'),nav=$('nav'),bar=$('.toolbar'),gate=$('#gate'),footer=$('footer');
@@ -35,7 +48,7 @@ function content(box,body){let dest=box,lines=body.trim().split('\n');for(let i=
 if(s.startsWith('|')&&lines[i+1]?.trim().startsWith('|')){let h=cells(s),align=cells(lines[++i]),wrap=el('div','scroll'),t=el('table'),head=el('thead'),r=el('tr'),b=el('tbody');h.forEach((v,j)=>{let th=el('th',align[j]?.endsWith(':')?'num':'',plain(v));th.scope='col';r.append(th)});head.append(r);t.append(head,b);while(lines[i+1]?.trim().startsWith('|')){let row=el('tr');cells(lines[++i]).forEach((v,j)=>{let cell=el('td',align[j]?.endsWith(':')?'num':'');cell.dataset.title=plain(h[j]);cell.append(inline(el('span'),v));row.append(cell)});b.append(row)}wrap.append(t);dest.append(wrap);continue}
 if(s.startsWith('### ')){dest.append(el('h3','',s.slice(4)));continue}dest.append(inline(el('p',s.startsWith('>')?'warn':''),s.replace(/^>\s*/,'')))}}
 function metric(target,label,value,unit,note,key){let card=el('div','card'),row=el('div','row'),glyph=el('div','glyph'),v=el('div');glyph.append(icon(key));row.append(label,glyph);v.append(el('strong','',value??'—'),el('span','unit',value==null?'待查':unit));card.append(row,v,el('small','',note));target.append(card)}
-function chart(root,name,caption,items,max){let data=items.filter(r=>r[1]!==null);if(!data.length)return;let sec=el('section'),line=el('div','row'),bars=el('div','bars');line.append(el('h2','',name),el('small','',caption));let peak=max||Math.max(1,...data.map(d=>d[1]));for(let [k,v,suffix] of data){let row=el('div'),track=el('i'),fill=el('em');fill.style.width=Math.min(100,100*v/peak)+'%';track.append(fill);row.append(el('span','',k),track,el('b','',v+(suffix||'')));bars.append(row)}sec.append(line,bars);root.append(sec)}
+function chart(root,name,caption,items,max){let data=items.filter(r=>r[1]!==null||r[0].includes('ChatGPT'));if(!data.length)return;let sec=el('section'),line=el('div','row'),bars=el('div','bars');line.append(el('h2','',name),el('small','',caption));let peak=max||Math.max(1,...data.map(d=>d[1]));for(let [k,v,suffix] of data){let row=el('div'),track=el('i'),fill=el('em');fill.style.width=Math.min(100,100*v/peak)+'%';if(v!==null)track.append(fill);else track.style.background='none';row.append(el('span','',k),track,el('b',v===null?'dim':'',v===null?'待查':v+(suffix||'')));bars.append(row)}sec.append(line,bars);root.append(sec)}
 function render(md,stamp,locked=false){
 report.replaceChildren();nav.replaceChildren();bar.replaceChildren();footer.replaceChildren();gate.hidden=true;
 const parts={};let last='';for(let line of md.split(/\r?\n/)){if(line.startsWith('## ')){last=line.slice(3).trim();parts[last]=''}else if(/^<!-- \w+:END -->/.test(line))last='';else if(last)parts[last]+=line+'\n'}
@@ -52,11 +65,97 @@ let updates=Array.from(md.matchAll(/<!-- (?:TRAFFIC|USAGE)_SUMMARY:BEGIN -->\s*(
 let charts=el('div','charts');chart(charts,'節目下載','單日 · UTC',shows.map(s=>[s[0],num(s[1])]));if(ai.length)chart(charts,'AI 週額度','剩餘比例',ai.map(r=>[r[0].replace('Antigravity · ','AG · '),num(r[1]),'%']),100);else chart(charts,'Threads 主題','累計瀏覽',rows('社群導流',1).map(r=>[r[0],num(r[1])]));if(charts.children.length)report.append(charts);
 for(let [title,id,label] of groups){if(!parts[title])continue;if(id==='sites'||id==='ai')report.append(el('div','group',id==='sites'?'流量與內容':'用量與維運'));navItem(label,id);let sec=el('section');sec.id=id;let row=el('div','row');row.append(el('h2','',title));sec.append(row);content(sec,parts[title]);report.append(sec)}
 let f=el('div','row'),a=el('a','','回到頂端 ↑');a.href='#top';f.append(el('small','','網站採台北時間 · Podcast 採 UTC · 各區資料日期以來源標註為準'),a);footer.append(f);
-const select=()=>{for(const a of nav.children)a.classList.toggle('active',a.hash===(location.hash||'#top'))};window.onhashchange=select;select();
+const select=()=>{for(const a of nav.children)a.classList.toggle('active',a.hash===(location.hash||'#top'))};select();
 button('print','列印',()=>window.print());if(locked)button('lock','上鎖',()=>location.reload());
-if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView()
+if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior:'instant'})
 }
 
-const data=JSON.parse($('#data').textContent);render(data.body,data.time);
+
+const isoDay=t=>new Date(t).toISOString().slice(0,10);
+const moveDay=(date,offset)=>isoDay(Date.parse(date+'T00:00:00Z')+offset*86400000);
+function periodKey(day,mode){
+ return mode==='month'?day.slice(0,7):moveDay(day,-((new Date(day+'T00:00:00Z').getUTCDay()+6)%7))
+}
+function rangeFor(key){
+ const isMonth=key.length===7, start=isMonth?key+'-01':key;
+ let end=isMonth?isoDay(Date.UTC(+key.slice(0,4),+key.slice(5),0)):moveDay(start,6);
+ return {start,end,len:Math.round((Date.parse(end)-Date.parse(start))/86400000)+1}
+}
+function calc(days,key){
+ const r=rangeFor(key),mode=key.length===7?'month':'week', prior=rangeFor(periodKey(moveDay(r.start,-1),mode));
+ const getRows=span=>Object.keys(days).filter(k=>k>=span.start&&k<=span.end).sort().map(k=>({date:k,...days[k]}));
+ const now=getRows(r),before=getRows(prior);
+ const values=(k,rows=now)=>rows.filter(d=>Number.isFinite(d[k])&&d[k]>=0);
+ const sum=(k,rows=now)=>{const a=values(k,rows);return a.length?a.reduce((s,d)=>s+d[k],0):null};
+ const change=k=>{let a=values(k),b=values(k,before);if(a.length!==r.len||b.length!==prior.len||[...a,...b].some(d=>d.partial))return '資料不足';let base=sum(k,before);if(!base)return '基期為 0';let p=(sum(k)/base-1)*100;return (p>0?'+':'')+p.toFixed(1)+'%'};
+ const common=ks=>now.filter(d=>ks.every(k=>Number.isFinite(d[k])&&d[k]>=0));
+ const span=k=>{let a=values(k);return a.length?a.length+'／'+r.len+' 天'+(a.some(d=>d.partial)?' *':''):'未取得'};
+ return {r,now,values,sum,change,common,span}
+}
+const data=JSON.parse($('#data').textContent), archive=JSON.parse($('#history').textContent);
+const glyph=v=>v==null?'—':v.toLocaleString('zh-TW');
+const pct=(x,y)=>y>0&&x!=null?(100*x/y).toFixed(1)+'%':'—';
+const aiNames=[['gpt','ChatGPT／Codex'],['gemini','Gemini 網頁'],['claude','Claude 網頁'],['agGemini','AG · Gemini'],['agGroup','AG · Claude／GPT']];
+const showsByKey=[['sister','姐姐陪我讀一章'],['night','夜燈偵探社'],['think','小小想一想']];
+function addTable(parent,labels,rows){
+ let wrapper=el('div','scroll'),table=el('table'),head=el('thead'),body=el('tbody'),r=el('tr');
+ labels.forEach((label,i)=>{let th=el('th',i?'num':'',label);th.scope='col';r.append(th)});head.append(r);
+ for(let row of rows){let tr=el('tr');row.forEach((value,i)=>{let td=el('td',i?'num':'');td.dataset.title=labels[i];td.append(el('span','',value??'—'));tr.append(td)});body.append(tr)}
+ table.append(head,body);wrapper.append(table);parent.append(wrapper)
+}
+function reportPage(mode,key){
+ const week=mode==='week',period=week?'週':'月',title=period+'報',id=(week?'W':'M')+key;
+ const {now,r,values,sum,common,span,change}=calc(archive.days,key);
+ const navlink=(text,k)=>{let a=el('a','',text);a.href='#'+mode+'/'+key+'/'+k;nav.append(a)};
+ const section=(name,k,short)=>{let s=el('section');s.id=k;navlink(short||name,k);s.append(el('h2','',name));report.append(s);return s};
+ navlink('總覽','top');button('print','列印',()=>window.print());
+ let intro=el('div','intro row'),caption=el('div','tag');caption.append(icon('calendar'),r.start+' 至 '+r.end);
+ intro.append(el('h1','',title+' · '+(r.end>=data.time.slice(0,10)?'進行中':'期間回顧')),caption);report.append(intro);
+ let cards=el('div','cards');for(const [k,label] of [['kid','小日和'],['wake','醒來就知道'],['fb','Facebook 導站']])metric(cards,label,glyph(sum(k))==='—'?null:glyph(sum(k)),'造訪',span(k),k==='fb'?'link':'site');
+ let complete=common(['night','think','sister']),dl=complete.length?complete.reduce((s,d)=>s+d.night+d.think+d.sister,0):null;
+ metric(cards,'三節目合計',dl==null?null:glyph(dl),'下載',complete.length+'／'+r.len+' 天同時有數據','audio');report.append(cards);
+ const hints=archive.notes[id]||[],tips=[];
+ let paired=common(['fb','kid']),webTotal=sum('kid',paired),social=sum('fb',paired);
+ if(webTotal)tips.push('有來源紀錄的 '+paired.length+' 天，小日和 '+webTotal+' 次造訪中有 '+social+' 次來自 Facebook（'+pct(social,webTotal)+'）。下次同主題用不同追蹤連結，分辨各平台轉入。');
+ if(dl){let lead=showsByKey.map(([k,n])=>[n,sum(k,complete)]).sort((a,b)=>b[1]-a[1])[0];tips.push('《'+lead[0]+'》占三節目可比較下載量的 '+pct(lead[1],dl)+'。比較上架後七天的單集表現，檢查高下載是否集中在少數單集。')}
+ const pool=common(['claude','gemini']).filter(d=>d.claude<=15&&d.gemini>=50);
+ if(pool.length)tips.push('有 '+pool.length+' 天查到 Claude 週餘額不超過 15%，同時 Gemini 仍剩一半以上。可把公開資料整理移到 Gemini，保留 Claude 做最後審稿。');
+ const insights=section('觀察與下一步','advice','建議');insights.classList.add('recommend');let ol=el('ol');
+ let list=hints.length?hints:tips;if(!list.length)list=['尚無足夠的完整日資料。先核對來源與日期，等有可比較的資料再調整內容。'];
+ for(let s of list)ol.append(el('li','',s));insights.append(ol,el('p','periodfoot','僅加總有紀錄的日期，缺值不當成零。* 含開始追蹤當日的部分資料。兩期均完整且基期大於零才顯示增減率。'));
+ let charts=el('div','charts');chart(charts,'節目下載','已記錄日 · UTC',showsByKey.map(([k,n])=>[n,sum(k)]));chart(charts,'AI 週額度','期間最後讀數',aiNames.map(([k,n])=>[n,values(k).at(-1)?.[k]??null,'%']));if(charts.children.length)report.append(charts);
+ let traffic=section('網站與社群','sites','網站');
+ addTable(traffic,['指標','已記錄合計','涵蓋天數','較上'+period],[['kid','小日和造訪'],['kidPV','小日和瀏覽'],['schoolPV','國小額滿頁瀏覽'],['wake','醒來就知道造訪'],['wakePV','醒來就知道瀏覽'],['fb','Facebook 導站'],['ig','Instagram 導站'],['threads','Threads 導站']].map(([k,n])=>[n,glyph(sum(k)),span(k),change(k)]));
+ let health=common(['clsBad','clsN']);if(health.length)traffic.append(el('p','','小日和版面位移不良樣本 '+sum('clsBad',health)+'／'+sum('clsN',health)+'（'+pct(sum('clsBad',health),sum('clsN',health))+'），涵蓋 '+health.length+' 天。'));
+ let podcast=section('Podcast 下載','podcast','Podcast');
+ addTable(podcast,['節目','下載量','涵蓋天數','較上'+period,'最高單日'],showsByKey.map(([k,n])=>{let top=values(k).sort((a,b)=>b[k]-a[k])[0];return [n,glyph(sum(k)),span(k),change(k),top?top.date.slice(5)+' · '+top[k]+' 次':'—']}));
+ podcast.append(el('p','','合計只取三個節目同時有紀錄的日期。各節目依自身有紀錄日期計算。下載不等於聽眾人數，未按上架集數調整。'));
+ let ai=section('AI 與 GPT 剩餘額度','ai','AI');
+ addTable(ai,['平台','週餘額最低','最後讀數','查驗日期','讀數天數'],aiNames.map(([k,n])=>{let rows=values(k),last=rows.at(-1);return [n,last?Math.min(...rows.map(d=>d[k]))+'%':'—',last?last[k]+'%':'待查',last?.date,rows.length]}));
+ ai.append(el('p','','取各日最後有效的週餘額，不跨重置日推算消耗。ChatGPT／Codex 和 Antigravity 的 Claude／GPT 分開記錄。'));
+ let ops=section('GitHub 與 Orca','ops','維運');
+ let snapshots=values('ghMonth'),runs=common(['ok','fail']),money=values('extraUSD').at(-1);
+ if(snapshots.length){let m=new Map();for(let d of snapshots)m.set(d.date.slice(0,7),d);for(let [month,d] of m)ops.append(el('p','',month+' 截至 '+d.date+' 的 Actions 月累計暫估 '+d.ghMonth+' 分鐘。'+(week?'這是該月快照，不能當作本週用量。':'')))}
+ if(money)ops.append(el('p','','最近帳單快照（'+money.date+'）折抵後額外費用 US$'+money.extraUSD+'。'));
+ if(runs.length)ops.append(el('p','','Orca '+runs.length+' 份日報記錄 '+sum('ok',runs)+' 次成功、'+sum('fail',runs)+' 次失敗或中斷。日報截止後的執行與恢復情況未納入。'));
+ if(!runs.length&&!money&&!snapshots.length)ops.append(el('p','','本期尚無已核實的維運數據。'));
+ let detail=section('逐日記錄','records','明細');
+ addTable(detail,['日期','小日和造訪','醒來造訪','姐姐下載','夜燈下載','小小下載','GPT 週剩餘'],now.slice().reverse().map(d=>[d.date+(d.partial?' *':''),...['kid','wake','sister','night','think'].map(k=>glyph(d[k])),d.gpt==null?'—':d.gpt+'%']));
+ detail.append(el('p','','網站與 AI 使用台北日期，節目依 UTC。兩者日期邊界不同，不推論流量與下載直接相關。'));
+ footer.append(el('small','','依據 Cloudflare、SoundOn、AI 平台與維運日報彙整。資料更新於 '+data.time+'（台北）。'));
+}
+function route(){
+ let [mode,key,anchor]=location.hash.slice(1).split('/'),isPeriod=['week','month'].includes(mode);if(!isPeriod)mode='day';
+ let tools=$('.periodhead'),tabs=el('div','tabs');tools.replaceChildren(tabs);
+ for(let [kind,label] of [['day','每日總覽'],['week','週報'],['month','月報']]){let a=el('a','',label);a.href=kind==='day'?'#top':'#'+kind;if(kind===mode)a.setAttribute('aria-current','page');tabs.append(a)}
+ report.replaceChildren();nav.replaceChildren();bar.replaceChildren();footer.replaceChildren();
+ if(!isPeriod){render(data.body,data.time);document.title='流量總管｜每日總覽';return}
+ const all=Object.keys(archive.days).sort().reverse(), keys=[...new Set(all.map(d=>periodKey(d,mode)))];
+ if(!keys.includes(key))key=keys.find(k=>all.some(d=>periodKey(d,mode)===k&&['kid','sister','night'].some(f=>archive.days[d][f]!=null)))||keys[0];
+ const pick=el('select');pick.setAttribute('aria-label','選擇報表期間');for(let k of keys){let r=rangeFor(k),option=el('option','',mode==='week'?r.start+' 至 '+r.end:k.replace('-',' 年 ')+' 月');option.value=k;option.selected=k===key;pick.append(option)}pick.onchange=()=>location.hash=mode+'/'+pick.value;tools.append(pick);document.title='流量總管｜'+(mode==='week'?'週報':'月報')+' '+key;
+ reportPage(mode,key);for(const link of nav.children)link.classList.toggle('active',link.hash.endsWith('/'+(anchor||'top')));
+ (document.getElementById(anchor||'top')||document.body).scrollIntoView({behavior:'instant'})
+}
+window.addEventListener('hashchange',route);route();
 </script>
 </body></html>
